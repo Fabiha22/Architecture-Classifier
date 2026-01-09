@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#4C51BF"
+                android:endColor="#667EEA"
+                android:angle="135"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <bitmap
+            android:src="@drawable/pattern_overlay"
+            android:gravity="center"
+            android:alpha="0.1" />
+    </item>
+</layer-list>
